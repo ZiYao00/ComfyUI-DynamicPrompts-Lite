@@ -1,0 +1,6 @@
+full body,standing,{stiletto_heels|stiletto_boots},long legs,slim legs
+{standing|sitting|kneeling|squatting|lying}
+{standing legs|squatting|leg up pose|arched back}
+catwalk,fashion show,fashion stage,runaway,solo focus,neon sign,spotlight, stage lights,audience,crowd
+motion line, speed line, dynamic
+{karate ready stance with fists chambered | taekwondo kicking pose | muay thai guard with raised elbows | wing chun centerline posture}

@@ -1,0 +1,24 @@
+real outdoor, historic mediterranean town, {ancient ruins|palm trees|stone streets|coastal buildings}, {heavy rain|mist|cloudy sky|orange sky|sunset}, {natural light|soft lighting|ambient light|long shadows}
+real outdoor, historic northern city, {downtown|ancient ruins|frost-covered trees|stone streets}, {cumulonimbus clouds|thunderclouds|mist|cloudy sky|deep blue sky}, {natural light|soft lighting|ambient light|long shadows}
+real outdoor, urban and natural landscape, {downtown|snowy street|basketball court|frost-covered trees|ancient ruins|cherry blossoms|palm trees}, {heavy rain|mist|windy day|thunderclouds|cloudy sky|blue sky|sunset}, {natural light|soft lighting|ambient light|long shadows}
+New York City, USA
+Paris, France
+Tokyo, Japan
+London, UK
+Rome, Italy
+Dubai, UAE
+Beijing, China
+Sydney, Australia
+Los Angeles, USA
+Istanbul, Turkey
+Rio de Janeiro, Brazil
+Bangkok, Thailand
+Amsterdam, Netherlands
+Barcelona, Spain
+Moscow, Russia
+Mumbai, India
+Cape Town, South Africa
+Buenos Aires, Argentina
+Hong Kong, China
+Toronto, Canada
+public_indecency,pedestrian street, shop, road, large crowds, pedestrian

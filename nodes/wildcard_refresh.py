@@ -16,19 +16,21 @@ class RefreshResult:
 
 
 def get_wildcards_folder() -> Path:
-    """Return the wildcard directory owned by this plugin."""
-    plugin_wildcards = Path(__file__).resolve().parent.parent / "wildcards"
-    if plugin_wildcards.exists():
+    """Return the bundled wildcard directory for this plugin installation."""
+    plugin_root = Path(__file__).resolve().parent.parent
+    plugin_wildcards = plugin_root / "wildcards"
+    if plugin_wildcards.is_dir():
         return plugin_wildcards
 
-    from folder_paths import base_path
-
-    wildcard_path = Path(base_path) / "wildcards"
-    if wildcard_path.exists():
-        return wildcard_path
-
-    plugin_wildcards.mkdir(parents=True, exist_ok=True)
-    return plugin_wildcards
+    raise FileNotFoundError(
+        "Bundled wildcard directory is unavailable for "
+        "ComfyUI-DynamicPrompts-Lite. "
+        f"Plugin root: {plugin_root}. "
+        f"Expected wildcard directory: {plugin_wildcards}. "
+        f"Exists: {plugin_wildcards.exists()}. "
+        f"Is directory: {plugin_wildcards.is_dir()}. "
+        "Reinstall the complete plugin release, including its wildcards directory."
+    )
 
 
 def _build_manifest(root: Path) -> tuple[tuple[str, int, int], ...]:

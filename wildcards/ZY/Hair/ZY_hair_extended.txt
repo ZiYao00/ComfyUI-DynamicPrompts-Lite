@@ -1,0 +1,13 @@
+{blonde|black|brown|pink} hair styled in {|low|high} twin buns
+{blonde|black|brown|pink} shoulder-length hair styled in a half-up bun
+{blonde|black|brown|pink} {long|shoulder|short} hair styled in a loose bun
+{blonde|black|brown|pink} {long|shoulder|short} hair styled in a {|low|high} braided bun
+{blonde|black|brown|pink} long|shoulder hair styled in a loose bun with {parted_bangs|blunt_bangs}
+{blonde|black|brown|pink} {long|shoulder|short} hair styled in a {|low|high} bun with {|parted_bangs|blunt_bangs|asymmetrical_bangs}{blonde|black|brown|pink} {long|shoulder|short} hair styled in a half-up bun with {parted_bangs|blunt_bangs|asymmetrical_bangs}
+{blonde|black|brown|pink} {long|shoulder|short|medium-length} hair tucked behind one ear
+{blonde|black|brown|pink} {short|chin-length short|shoulder} hair styled in {|low|high} twin braids
+{blonde|black|brown|pink} {short|chin-length short|} {hair|straight hair|bob|bob cut|asymmetrical bob} with one side tucked behind the ear
+
+{blonde|black|brown|pink} {long|shoulder} {straight|straight_bang_cut|wavy|ponytail|bob_bang_cut} with {curly|bangs|long|shoulder_locks|side-swept_bangs|small_wave_curls|light_wave_curls|collarbone-length|Center-parted|a_deep_side_part_and_bangs}
+
+{blonde|black|brown|pink} short {straight|straight_bang_cut|wavy|ponytail|bob_bang_cut} with {curly|bangs|long|shoulder_locks|side-swept_bangs|small_wave_curls|light_wave_curls_|collarbone-length|Center-parted|a_deep_side_part_and_bangs}

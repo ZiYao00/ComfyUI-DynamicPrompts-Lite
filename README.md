@@ -30,11 +30,9 @@ Restart ComfyUI once after installation. No separate `install.py` step is needed
 
 ## Wildcards
 
-The plugin uses its own `wildcards` directory. It supports `.txt`, `.json`, and `.yaml` wildcard files. A Windows directory Junction is supported, which is useful when one wildcard library is shared by multiple ComfyUI installations:
+The plugin includes a versioned wildcard collection in its own `wildcards` directory. It supports `.txt`, `.json`, and `.yaml` wildcard files. The collection is resolved relative to the installed plugin directory, so it works in clean local, test, and cloud installations without an external directory link.
 
-```bat
-mklink /J "custom_nodes\ComfyUI-DynamicPrompts-Lite\wildcards" "G:\CommonFile\wildcards\wildcards"
-```
+The included collection version and its change history are recorded in `wildcards/VERSION` and `wildcards/CHANGELOG.md`. Only supported wildcard data is distributed; local editor metadata and preview assets are excluded.
 
 After editing and saving any supported wildcard file:
 
@@ -47,7 +45,7 @@ The button checks file names, modification times, and sizes. It only invalidates
 
 - Existing workflows containing `DPMagicPrompt` will show a missing node because Magic Prompt was intentionally removed.
 - This fork keeps the other original node identifiers for workflow compatibility.
-- The shared wildcard directory itself is ignored by Git and is never included in this repository.
+- The bundled wildcard collection is separate from the private editable source. Changes reach users only when a new collection snapshot is intentionally released.
 
 ## Credits and license
 

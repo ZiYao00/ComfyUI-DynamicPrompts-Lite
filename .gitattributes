@@ -1,0 +1,2 @@
+# Keep bundled wildcard data byte-stable across operating systems.
+wildcards/** text eol=lf

@@ -1,0 +1,7 @@
+open_clothes, undressing_another, 
+{revealing_clothes | completely_nude | topless}, shiny skin, glossy skin, oiled,  
+slight exposure, clothes lift, bra lift, expose breasts, backless bra,
+slight exposure,pants pull down, perky_breasts, {expose_breasts | expose_full_tits},expose_pussy, {bottomless | (panties_aside, panty seam line at center of back)},
+slight exposure, {clothes | dress | skirt | pants} pull up, perky_breasts, {expose_breasts | expose_full_tits},expose_pussy, {bottomless | (panties_aside, panty seam line at center of back)},
+slight exposure, trousers pull down, clothes lift, bra lift, lifted by self, expose panties, cage bra, bikini panties,panties_aside, panty seam line at center of back,high-cut panties,
+slight exposure, {revealing_clothes | (clothes_lift, bra_lift, skirt_lift)}, perky_breasts, {expose_breasts | expose_full_tits},expose_pussy, {bottomless | (panties_aside, panty seam line at center of back)},

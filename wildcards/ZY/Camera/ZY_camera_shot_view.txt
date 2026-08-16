@@ -1,0 +1,92 @@
+extreme close-up
+close-up
+medium close-up
+medium shot
+medium long shot
+half-length photo
+full shot
+extreme long shot
+long shot
+medium full shot
+full_close_up
+wide_close_up
+close_shot
+close-up_shot
+full_body_(full_shot)
+standing_full_body_(full_shot)
+cowboy_shot
+very_wide_shot
+low_angle
+from_below
+bird’s-eye view
+worm's eye
+dutch angle
+dramatic_angle
+from_front
+from_above
+front_view
+shot_from_the_front
+eye_view
+feet view
+front_view_shot
+from_behind
+from_side
+facing_viewer
+facing_camera
+point-of-view shot (POV)
+over-the-shoulder shot
+two-shot
+dolly zoom
+zoomout
+pov_from_behind
+overthe_shoulder_view
+fisheye shot
+telephoto shot
+macro shot
+tilt-shift shot
+HDRI
+film_still
+partially_underwater_shot
+lens_flare
+lens_flare_abuse
+perspective
+atmospheric_perspective
+vanishing_point
+aerial view
+hatching_texture
+foreshortening
+camera_lens
+lens_02
+single-lens_reflex_camera
+twin-lens_reflex_camera
+sharp_focus
+negative_space
+depth_of_field
+bokeh
+three_sided_view
+4:3_aspect_ratio
+photoshoot
+focused_subject
+cowboy shot
+establishing shot
+low-angle shot
+From above
+Front view
+From side
+From behind
+From below
+High up
+Bottom-Up Perspective shot
+Straight-on
+Eye-level angle view
+Ground level view
+Sideways
+View from below
+View from Above shot
+View from the side shot
+View from behind shot
+Pov from behind
+Worm's Eye View shot
+Low Angle shot
+Point-of-view shot
+Fisheye-shot

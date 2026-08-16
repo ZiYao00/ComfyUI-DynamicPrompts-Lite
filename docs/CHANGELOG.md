@@ -1,3 +1,7 @@
+Unreleased - Bundle Wildcards Collection v1.0.0 as a versioned plugin resource.
+The collection is now included in clean installations instead of relying on a local Windows Junction.
+Missing bundled resources now raise a direct error instead of silently falling back to or creating another wildcard directory.
+
 0.3.0 - Maintained Lite fork release. Removed the Magic Prompt node and its
 Transformers dependency, made the plugin load from its own wildcard directory,
 and added a manual wildcard refresh button to Random Prompts. The refresh uses

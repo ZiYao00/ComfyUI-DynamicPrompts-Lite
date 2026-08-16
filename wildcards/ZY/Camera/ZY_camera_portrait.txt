@@ -1,0 +1,2 @@
+{low-angle | eye-level | high-angle}, {full_body | half-body portrait | medium shot | close-up | extreme close-up}
+portrait, close up, ((solo, focus on face))

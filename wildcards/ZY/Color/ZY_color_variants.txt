@@ -1,0 +1,28 @@
+{ neon yellow | fluorescent yellow | bright yellow | Glowing Acid yellow | yellow | golden yellow | soft yellow | lemon yellow | pastel yellow | sunflower yellow }
+{ neon orange | fluorescent orange | bright orange | Glowing Acid orange | orange | deep orange | sunset orange | fiery orange | pumpkin orange | tangerine orange }
+{ neon green | fluorescent green | bright green | Glowing Acid green | green | lime green | emerald green | jungle green | pastel green | forest green }
+{ neon brown | fluorescent brown | bright brown | Glowing Acid brown | brown | chestnut brown | chocolate brown | caramel brown | coffee brown | hazelnut brown }
+{ neon white | fluorescent white | bright white | Glowing Acid white | white | translucent white | transparent | pearl white | snow white | ghostly white }
+{ neon black | fluorescent black | bright black | Glowing Acid black | black | deep black | midnight black | onyx black | obsidian black | matte black }
+{ neon red | fluorescent red | bright red | Glowing Acid red | red | ruby red | crimson red | cherry red | fire red | blood red }
+{ neon pink | fluorescent pink | bright pink | Glowing Acid pink | pink | hot pink | bubblegum pink | fuchsia pink | pastel pink | cotton candy pink }
+{ neon purple | fluorescent purple | bright purple | Glowing Acid purple | purple | deep purple | royal purple | lavender purple | violet purple | amethyst purple }
+{ neon rainbow | fluorescent rainbow | bright rainbow | Glowing Acid rainbow | rainbow | vibrant rainbow | pastel rainbow | shimmering rainbow | prismatic rainbow | iridescent rainbow }
+{ neon gold | fluorescent gold | bright gold | Glowing Acid gold | gold | golden yellow | metallic gold | shimmering gold | deep gold | antique gold }
+{ neon silver | fluorescent silver | bright silver | Glowing Acid silver | silver | metallic silver | shimmering silver | deep silver | chrome silver | platinum silver }
+{ neon blue | fluorescent blue | bright blue | Glowing Acid blue | blue | electric blue | sky blue | deep blue | navy blue | pastel blue }
+{ neon turquoise | fluorescent turquoise | bright turquoise | Glowing Acid turquoise | turquoise | deep turquoise | electric turquoise | soft turquoise | pastel turquoise | cyan-turquoise }
+{ neon cyan | fluorescent cyan | bright cyan | Glowing Acid cyan | cyan | electric cyan | light cyan | deep cyan | sky cyan | pastel cyan }
+{ neon teal | fluorescent teal | bright teal | Glowing Acid teal | teal | deep teal | dark teal | soft teal | aqua teal | bluish teal }
+{ neon magenta | fluorescent magenta | bright magenta | Glowing Acid magenta | magenta | deep magenta | electric magenta | hot magenta | fuchsia magenta | pastel magenta }
+{ neon burgundy | fluorescent burgundy | bright burgundy | Glowing Acid burgundy | burgundy | deep burgundy | dark burgundy | wine burgundy | red-burgundy | rich burgundy }
+{ neon coral | fluorescent coral | bright coral | Glowing Acid coral | coral | deep coral | soft coral | pastel coral | pink-coral | orange-coral }
+{ neon peach | fluorescent peach | bright peach | Glowing Acid peach | peach | soft peach | pastel peach | light peach | warm peach | pinkish peach }
+{ neon indigo | fluorescent indigo | bright indigo | Glowing Acid indigo | indigo | deep indigo | dark indigo | electric indigo | blue-indigo | violet-indigo }
+{ neon olive | fluorescent olive | bright olive | Glowing Acid olive | olive | deep olive | dark olive | soft olive | pastel olive | yellowish olive }
+{ neon bronze | fluorescent bronze | bright bronze | Glowing Acid bronze | bronze | deep bronze | metallic bronze | golden bronze | antique bronze | warm bronze }
+{ neon copper | fluorescent copper | bright copper | Glowing Acid copper | copper | deep copper | metallic copper | reddish copper | antique copper | soft copper }
+{ neon lavender | fluorescent lavender | bright lavender | Glowing Acid lavender | lavender | soft lavender | pastel lavender | deep lavender | light lavender | purple-lavender }
+{ neon mint | fluorescent mint | bright mint | Glowing Acid mint | mint | soft mint | pastel mint | deep mint | light mint | green-mint }
+{ neon periwinkle | fluorescent periwinkle | bright periwinkle | Glowing Acid periwinkle | periwinkle | soft periwinkle | pastel periwinkle | deep periwinkle | light periwinkle | blue-periwinkle }
+{ neon ivory | fluorescent ivory | bright ivory | Glowing Acid ivory | ivory | soft ivory | pastel ivory | deep ivory | light ivory | warm ivory }

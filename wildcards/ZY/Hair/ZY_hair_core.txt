@@ -1,0 +1,8 @@
+{blonde|black|brown|pink} {short|very_short} {|wavy} hair with {bob|parted_bangs|blunt_bangs|asymmetrical_bangs}
+{blonde|black|brown|pink} {long|shoulder} {straight|wavy} hair with {|cut} {bob|ponytail|bangs}
+{blonde|black|brown|pink} {short|shoulder} hair styled in a bob cut with asymmetrical bangs 
+{blonde|black|brown|pink} {short|medium-length} hair styled in a bob cut with parted bangs
+{blonde|black|brown|pink} long hair styled in a half updo with {parted_bangs|blunt_bangs}
+{blonde|black|brown|pink} {short|shoulder} hair styled in a half updo
+{blonde|black|brown|pink} {short|shoulder} straight hair with {parted_bangs|blunt_bangs|the_forehead_visible}
+{blonde|black|brown|pink} {long|short|very_short} {straight|wavy} hair with {bob|parted_bangs|blunt_bangs}

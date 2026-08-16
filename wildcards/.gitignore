@@ -1,0 +1,9 @@
+# Publish only the repository maintainer's curated ZY collection.
+*
+!.gitignore
+!VERSION
+!CHANGELOG.md
+!SOURCES.md
+!MANIFEST.sha256
+!ZY/
+!ZY/**
